@@ -8,7 +8,7 @@ export const homeBtnSlice = createSlice({
     reducers: {
         setIsHomeBtnVisible: (state, action) => {
             state.isHomeBtnVisible = action.payload
-        }
+        },
     },
 })
 
